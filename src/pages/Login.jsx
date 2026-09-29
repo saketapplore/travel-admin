@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { Eye, EyeOff, XCircle } from 'lucide-react';
 import toast from 'react-hot-toast';
@@ -177,6 +177,14 @@ const Login = () => {
               >
                 {showPassword ? <EyeOff className="w-5 h-5" /> : <Eye className="w-5 h-5" />}
               </button>
+            </div>
+            <div className="text-right pt-1">
+              <Link
+                to="/forgot-password"
+                className="text-xs font-bold text-white/80 hover:text-white underline underline-offset-4 transition-colors"
+              >
+                Forgot password?
+              </Link>
             </div>
           </div>
 
