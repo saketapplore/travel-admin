@@ -8,6 +8,7 @@ import RolesPermissions from './components/RolesPermissions';
 import BookingManagement from './components/BookingManagement';
 import DiscountsPackages from './components/DiscountsPackages';
 import GuestManagement from './components/GuestManagement';
+import PartialReturns from './components/PartialReturns';
 import FinancialManagement from './components/FinancialManagement';
 import ReportingAnalytics from './components/ReportingAnalytics';
 import ActivityLogs from './components/ActivityLogs';
@@ -27,6 +28,7 @@ const SuperAdminDashboard = () => {
     { id: 'users', module: 'adminUsers' },
     { id: 'roles', module: 'rolesPermissions' },
     { id: 'bookings', module: 'bookings' },
+    { id: 'partial-returns', module: 'bookings' },
     { id: 'guests', module: 'bookings' },
     { id: 'discounts', module: 'discounts' },
     { id: 'transactions', module: 'transactions' },
@@ -94,6 +96,7 @@ const SuperAdminDashboard = () => {
             {activeSection === 'users' && <AdminUsers />}
             {activeSection === 'roles' && <RolesPermissions />}
             {activeSection === 'bookings' && <BookingManagement />}
+            {activeSection === 'partial-returns' && <PartialReturns />}
             {activeSection === 'guests' && <GuestManagement />}
             {activeSection === 'discounts' && <DiscountsPackages />}
             {activeSection === 'transactions' && <FinancialManagement />}

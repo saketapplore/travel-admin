@@ -22,7 +22,14 @@ export const bookingService = {
   update: (id, data) => api.put(`/bookings/${id}`, data),
   delete: (id) => api.delete(`/bookings/${id}`),
   generateVoucher: (id) => api.post(`/bookings/${id}/generate-voucher`),
-  syncFromTBO: (id) => api.post(`/bookings/${id}/sync-from-tbo`)
+  syncFromTBO: (id) => api.post(`/bookings/${id}/sync-from-tbo`),
+
+  // Paid return trips that were only partly ticketed (e.g. the return flight failed).
+  getPartialReturns: ({ filter = 'needs_action', page = 1, limit = 20 } = {}) =>
+    api.get(`/bookings/partial-returns?filter=${filter}&page=${page}&limit=${limit}`),
+  // kind: 'inbound_only' (refund the return leg) | 'full' (nothing ticketed). Omit to use the automatic plan.
+  refundPartialReturn: (id, kind) =>
+    api.post(`/bookings/partial-returns/${id}/refund`, kind ? { kind } : {})
 };
 
 export default bookingService;
