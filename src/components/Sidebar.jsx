@@ -12,6 +12,8 @@ import {
   BarChart3,
   History,
   HelpCircle,
+  FileText,
+  Headset,
   BadgePercent,
   LayoutDashboard,
   UserX,
@@ -60,7 +62,9 @@ const Sidebar = ({ activeSection, setActiveSection }) => {
       )
     },
     { id: 'logs', label: 'Activity Logs', icon: <History className="w-5 h-5" />, module: 'logs' },
-    { id: 'faqs', label: 'FAQs', icon: <HelpCircle className="w-5 h-5" />, module: 'faqs' }
+    { id: 'faqs', label: 'FAQs', icon: <HelpCircle className="w-5 h-5" />, module: 'faqs' },
+    { id: 'policies', label: 'Policies', icon: <FileText className="w-5 h-5" />, module: 'faqs' },
+    { id: 'support', label: 'Support', icon: <Headset className="w-5 h-5" />, module: 'faqs' }
   ];
 
   const filteredMenuItems = menuItems.filter(item => {

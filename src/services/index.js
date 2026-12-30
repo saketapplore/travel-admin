@@ -11,6 +11,7 @@ export { accountService } from './accountService';
 export { roleService } from './roleService';
 export { permissionService } from './permissionService';
 export { faqService } from './faqService';
+export { policyService } from './policyService';
 export { transactionService } from './transactionService';
 export { staffService } from './staffService';
 export { discountService } from './discountService';

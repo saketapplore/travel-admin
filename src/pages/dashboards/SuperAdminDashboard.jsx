@@ -13,6 +13,8 @@ import FinancialManagement from './components/FinancialManagement';
 import ReportingAnalytics from './components/ReportingAnalytics';
 import ActivityLogs from './components/ActivityLogs';
 import FAQs from './components/FAQs';
+import Policies from './components/Policies';
+import SupportContact from './components/SupportContact';
 import PlatformFee from './components/PlatformFee';
 import StayManagement from './components/StayManagement';
 
@@ -34,7 +36,9 @@ const SuperAdminDashboard = () => {
     { id: 'transactions', module: 'transactions' },
     { id: 'financial-setting', module: 'financialSetting' },
     { id: 'logs', module: 'logs' },
-    { id: 'faqs', module: 'faqs' }
+    { id: 'faqs', module: 'faqs' },
+    { id: 'policies', module: 'faqs' },
+    { id: 'support', module: 'faqs' }
   ];
 
   // Default landing section after login: Reporting & Analytics (falls back to
@@ -104,6 +108,8 @@ const SuperAdminDashboard = () => {
             {activeSection === 'reporting' && <ReportingAnalytics />}
             {activeSection === 'logs' && <ActivityLogs />}
             {activeSection === 'faqs' && <FAQs />}
+            {activeSection === 'policies' && <Policies />}
+            {activeSection === 'support' && <SupportContact />}
           </div>
         )}
       </div>
